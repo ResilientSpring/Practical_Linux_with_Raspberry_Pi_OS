@@ -1,0 +1,2 @@
+# Practical_Linux_with_Raspberry_Pi_OS
+Personal practice
